@@ -1,4 +1,4 @@
-# Blockstream Com
+# Blockstream
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,133 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Blockstream Com is a company surfaced via the API Evangelist harvest backlog (source: secondary-market-caplight) and added to the network as a stub for full-pipeline profiling.
-- https://blockstream.com
+Blockstream is a blockchain technology company that provides full‑stack, Bitcoin‑focused solutions, including the Liquid sidechain, Blockstream Satellite, the Blockstream Green wallet, and the Blockstream Core node implementation. It empowers enterprises, developers, and individuals to adopt Bitcoin with confidence through infrastructure, hardware, and software products, fostering a more open and decentralized financial ecosystem.
+
+**Areas:** Company · Bitcoin · Blockchain · Infrastructure · Wallet
+
+## Blockstream on APIs.io
+
+Everything profiled for Blockstream is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/blockstream-com/](https://apis.io/providers/blockstream-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Blockstream Explorer API](https://apis.io/apis/blockstream-com/blockstream-explorer-api/) — API for accessing Blockstream's blockchain data explorer
+- [Blockstream API](https://apis.io/apis/blockstream-com/blockstream-com-api/) — Blockstream API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-11); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [GetV2AssetsResponse](https://apis.io/schemas/blockstream-com/blockstream-com-get-v2-assets-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Blockstream Com Context](https://apis.io/jsonld/blockstream-com/blockstream-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Blockstream API Rules](https://apis.io/rules/blockstream-com/blockstream-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Blockstream Authentication](https://apis.io/security/blockstream-com/blockstream-com-authentication/)
+- [Blockstream Domain Security](https://apis.io/security/blockstream-com/blockstream-com-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Blockstream Scopes](https://apis.io/scopes/blockstream-com/blockstream-com-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Blockstream Plans Pricing](https://apis.io/plans/blockstream-com/blockstream-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://blockstream.com)
+- [Documentation](https://blockstream.com/developer)
+- [Getting started](https://docs.liquid.net/docs/quickstart)
+- [API reference](https://blockstream.com/blockchain-data-explorer-api)
+- [Support](https://help.blockstream.com/)
+- [Blog](https://blog.blockstream.com/)
+- [Terms of service](https://blockstream.com/terms)
+- [Privacy policy](https://blockstream.com/privacy)
+- [GitHub](https://github.com/BlockstreamResearch)
+- [Status](https://status.blockstream.com/)
+
+## API Evangelist rating
+
+**Kin Score 52.7** — developing · rubric 0.34.0 · scored 2026-12-11
+
+| Facet | Score |
+|---|---|
+| Discoverability | 64.3 |
+| Contract quality | 55.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 33.3 |
+| Developer ergonomics | 55.8 |
+| Access clarity | 32.3 |
+
+**Agent readiness 26.9** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | negotiable (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | platform (partial credit) |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+
+**Regulatory alignment 25.9** — Payments
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/blockstream-com/](https://apis.io/providers/blockstream-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Blockstream: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/blockstream-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
